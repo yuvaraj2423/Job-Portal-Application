@@ -1,0 +1,28 @@
+.custom-navbar {
+
+    background: rgba(218, 127, 127, 0.1);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 4px 20px rgba(121, 29, 29, 0.1);
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+}
+
+.nav-link {
+
+    margin-left: 15px;
+
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+
+    transform: translateY(-2px);
+
+    color: #b9b8b3 !important;
+}
